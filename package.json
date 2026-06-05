@@ -1,0 +1,14 @@
+{
+  "name": "simpleapp-id-react",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel run dev",
+    "dev:frontend": "pnpm --filter simpleapp-id-react-frontend dev",
+    "dev:backend": "pnpm --filter simpleapp-id-react-backend dev"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
