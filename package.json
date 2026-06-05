@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "pnpm --parallel run dev",
-    "dev:frontend": "pnpm --filter simpleapp-id-react-frontend dev",
-    "dev:backend": "pnpm --filter simpleapp-id-react-backend dev"
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter simpleapp-id-react-backend dev",
+    "build": "pnpm --filter frontend build"
   },
   "workspaces": [
     "frontend",
